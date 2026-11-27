@@ -103,16 +103,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-banner {
     position: relative; isolation: isolate;
     padding: 40px 0 48px;
-    background: url("../images/anh2.jpg") center / cover no-repeat;
+    background: url("../images/bia.jpg") center 85% / cover no-repeat;
 }
 .hero-banner::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
-    background: rgba(223, 229, 197, .75);   /* lớp phủ oliu: .80 = mờ vừa */
+    background: rgba(223, 229, 197, .6);   /* lớp phủ oliu: càng cao càng mờ */
 }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
 .hero-grid.reverse { grid-template-columns: 1fr 1.05fr; }
-.hero-lead { font-family: var(--font-head); font-size: clamp(1.3rem, 3vw, 2rem); font-weight: 600; margin-bottom: 4px; }
-.brand-script {
+.hero-lead { font-family: "Montserrat", var(--font-body); font-size: clamp(1rem, 4.2vw, 2rem);; font-weight: 500; margin-bottom: 4px; }.brand-script {
     font-family: var(--font-script); font-weight: 400; color: var(--forest-500);
     font-size: clamp(3.4rem, 9vw, 6rem); line-height: 1.05; text-shadow: 3px 3px 0 var(--olive-200); margin: 0 0 12px;
 }
@@ -497,4 +496,64 @@ body.admin { background: var(--olive-50); }
 .shot img { display: block; width: 100% !important; height: auto !important; object-fit: contain !important; }
 @media (max-width: 640px) {
     .masonry { gap: 8px; }
+}
+
+/* Logo trong banner trang chủ */
+.hero-logo { margin: 0 0 14px; line-height: 0; }
+.hero-logo img { width: min(420px, 85%); height: auto; }
+
+/* Thanh menu không còn logo: căn menu ra giữa */
+.nav { justify-content: center; }
+.nav-links { margin-left: 0; }
+@media (max-width: 860px) {
+    .nav { justify-content: flex-end; }
+}
+
+/* Banner trang chủ: giữ chiều cao như trước, nội dung căn giữa theo chiều dọc */
+.hero-banner:has(.hero-logo) { min-height: 500px; display: flex; align-items: center; }
+.hero-banner:has(.hero-logo) > .container { width: min(1180px, 100% - 32px); }
+.hero-logo img { width: min(480px, 90%); }
+
+@media (max-width: 860px) {
+    .hero-banner:has(.hero-logo) { min-height: 0; }
+}
+
+/* Nút Đặt lịch ngay trên thanh menu: màu nâu theo logo */
+.nav-cta.btn-primary { background: #7a4538; color: #fff; box-shadow: 0 6px 16px rgba(122, 69, 56, .3); }
+.nav-cta.btn-primary:hover { background: #623528; }
+.nav-cta.btn-primary:active { background: #4f2a20; }
+
+/* ===== Banner trang chủ (kiểu C): chữ giữa, ảnh bìa, phủ tối phía trên ===== */
+.hero-banner:has(.hero-logo) {
+    background: url("../images/bia.jpg") center 72% / cover no-repeat;
+    min-height: 640px; display: flex; align-items: flex-start; padding: 56px 0;
+}
+.hero-banner:has(.hero-logo)::before {
+    background: linear-gradient(180deg, rgba(18, 48, 31, .82) 0%, rgba(18, 48, 31, .55) 45%, rgba(18, 48, 31, 0) 80%);
+}
+.hero-banner:has(.hero-logo) > .container { width: min(1180px, 100% - 32px); }
+.hero-banner:has(.hero-logo) .hero-grid { grid-template-columns: 1fr; }
+.hero-banner:has(.hero-logo) .hero-text { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+/* Logo lên đầu, màu trắng, không nền */
+.hero-banner:has(.hero-logo) .hero-logo { order: -1; margin: 0 0 18px; line-height: 0; }
+.hero-banner:has(.hero-logo) .hero-logo img { width: min(300px, 70%); height: auto; margin: 0 auto; filter: brightness(0) invert(1) drop-shadow(0 2px 10px rgba(0, 0, 0, .35)); }
+
+/* Chữ trắng, viết hoa */
+.hero-banner:has(.hero-logo) .hero-lead {
+    font-family: "Montserrat", var(--font-body); font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+    font-size: clamp(1.1rem, 3.4vw, 1.9rem); line-height: 1.4; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); margin-bottom: 14px;
+}
+.hero-banner:has(.hero-logo) .hero-sub { color: rgba(255, 255, 255, .92); }
+
+/* Nút: nâu + trắng */
+.hero-banner:has(.hero-logo) .btn-row { justify-content: center; }
+.hero-banner:has(.hero-logo) .btn-primary { background: #7a4538; box-shadow: 0 8px 20px rgba(0, 0, 0, .3); }
+.hero-banner:has(.hero-logo) .btn-primary:hover { background: #623528; }
+.hero-banner:has(.hero-logo) .btn-ghost { background: rgba(255, 255, 255, .95); border-color: transparent; }
+
+/* Điện thoại: phủ đều cho chữ rõ, banner tự co theo nội dung */
+@media (max-width: 860px) {
+    .hero-banner:has(.hero-logo) { min-height: 0; padding: 36px 0 40px; background-position: 82% 100%; }
+    .hero-banner:has(.hero-logo)::before { background: rgba(18, 48, 31, .62); }
 }

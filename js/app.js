@@ -347,7 +347,6 @@
         function act(k) { return nav === k ? "active" : ""; }
         var digits = SITE.Hotline.replace(/\D/g, "");
         return '<header class="site-header"><nav class="container nav" aria-label="Menu chính">' +
-            '<a class="logo" href="#/"><img src="images/coanhcoem.png" alt="Coanhcoem Studio" /></a>' +
             '<div class="nav-links" id="navLinks">' +
             '<a class="' + act("home") + '" href="#/">Trang chủ</a>' +
             '<a class="' + act("about") + '" href="#/gioi-thieu">Giới thiệu</a>' +
@@ -395,9 +394,8 @@
     pages.home = function () {
         return siteLayout("home",
             '<section class="hero"><div class="hero-banner"><div class="container hero-grid"><div class="hero-text">' +
-            '<p class="hero-lead">Lưu giữ những khoảnh khắc<br />đáng yêu cùng</p>' +
-            '<h1 class="brand-script">Coanhcoem<br/>Studio</h1>' +
-            '<p class="hero-sub">Photobooth xinh xắn dành cho mọi sự kiện<br />Đám cưới, sinh nhật, khai trương, sự kiện doanh nghiệp...</p>' +
+            '<p class="hero-lead">LƯU GIỮ NHỮNG KHOẢNH KHẮC<br />ĐÁNG YÊU CÙNG</p>' +
+            '<h1 class="hero-logo"><img src="images/coanhcoem.png" alt="Coanhcoem Studio" /></h1>' +            '<p class="hero-sub">Photobooth xinh xắn dành cho mọi sự kiện<br />Đám cưới, sinh nhật, khai trương, sự kiện doanh nghiệp...</p>' +
             '<div class="btn-row"><a class="btn btn-primary" href="#/dat-lich">Đặt lịch ngay →</a><a class="btn btn-ghost" href="#/dich-vu">Xem dịch vụ</a></div></div>' +
            '</div></div>' +
               '</section>' +
