@@ -394,7 +394,7 @@
     pages.home = function () {
         return siteLayout("home",
             '<section class="hero"><div class="hero-banner"><div class="container hero-grid"><div class="hero-text">' +
-            '<p class="hero-lead">LƯU GIỮ NHỮNG KHOẢNH KHẮC<br />ĐÁNG YÊU CÙNG</p>' +
+            '<p class="hero-lead">LƯU GIỮ NHỮNG KHOẢNH KHẮC<br />ĐÁNG YÊU</p>' +
             '<h1 class="hero-logo"><img src="images/coanhcoem.png" alt="Coanhcoem Studio" /></h1>' +            '<p class="hero-sub">Photobooth xinh xắn dành cho mọi sự kiện<br />Đám cưới, sinh nhật, khai trương, sự kiện doanh nghiệp...</p>' +
             '<div class="btn-row"><a class="btn btn-primary" href="#/dat-lich">Đặt lịch ngay →</a><a class="btn btn-ghost" href="#/dich-vu">Xem dịch vụ</a></div></div>' +
            '</div></div>' +
