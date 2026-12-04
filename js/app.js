@@ -406,6 +406,12 @@
             '<p class="section-sub">Gửi yêu cầu để được tư vấn gói photobooth phù hợp với sự kiện của bạn.</p>' +
             '<a class="btn btn-primary" href="#/dat-lich">Đặt lịch ngay →</a></div></section>');
     };
+        // Tạo danh sách ảnh theo dãy: range("khung", 1, 9) => images/khung1.jpg ... images/khung9.jpg
+    function range(prefix, from, to, ext) {
+        var out = [];
+        for (var i = from; i <= to; i++) out.push("images/" + prefix + i + "." + (ext || "jpg"));
+        return out;
+    }
         // 4 khung "Điểm đặc biệt" (trang Giới thiệu). img = ảnh nền (đặt trong images/), để "" nếu không muốn dùng ảnh.
     // 4 khung "Điểm đặc biệt". img = ảnh nền; photos = các ảnh hiện trong khung khi bấm (thêm bớt tùy ý, đặt trong images/).
     var FEATURES = [
@@ -413,8 +419,8 @@
           photos: ["images/tk.jpg", "images/c1.jpg", "images/c5.jpg"] },
         { title: "Hình ảnh chất lượng cao",   desc: "Máy ảnh chuyên nghiệp",     img: "images/may1.jpg",
           photos: ["images/may1.jpg", "images/may2.jpg"] },
-        { title: "Nhiều khung ảnh sáng tạo",  desc: "Liên tục cập nhật mẫu mới", img: "images/anh1.jpg",
-          photos: ["images/anh1.jpg", "images/khung2.jpg", "images/khung3.jpg", "images/khung1.jpg", "images/khung4.jpg", "images/khung5.jpg","images/khung6.jpg", "images/khung7.jpg","images/khung8.jpg","images/khung9.jpg"] },
+          { title: "Nhiều khung ảnh sáng tạo",  desc: "Liên tục cập nhật mẫu mới", img: "images/anh1.jpg",
+          photos: ["images/anh1.jpg"].concat(range("khung", 1, 19))},
         { title: "Dịch vụ tận tâm",           desc: "Hỗ trợ từ A - Z cho bạn",   img: "images/anh4.jpg",
           photos: ["images/anh4.jpg","images/biadn.jpg","images/pk.jpg","images/pk1.jpg"] }
     ];
