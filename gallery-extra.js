@@ -313,5 +313,30 @@ window.GALLERY_EXTRA = [
     "file": "upmxbz2t645.jpg",
     "cat": "Tiệc cưới",
     "title": "Tiệc cưới 5"
+  },
+  {
+    "file": "upmxbz6xju1.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 1"
+  },
+  {
+    "file": "upmxbz6xju2.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 2"
+  },
+  {
+    "file": "upmxbz6xju3.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 3"
+  },
+  {
+    "file": "upmxbz6xju4.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 4"
+  },
+  {
+    "file": "upmxbz6xju5.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 5"
   }
 ];
