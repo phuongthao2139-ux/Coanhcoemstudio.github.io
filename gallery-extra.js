@@ -138,5 +138,65 @@ window.GALLERY_EXTRA = [
     "file": "upmxbyurk47.jpg",
     "cat": "Tiệc cưới",
     "title": "Tiệc cưới 7"
+  },
+  {
+    "file": "upmxbyx95o1.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 1"
+  },
+  {
+    "file": "upmxbyx95o2.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 2"
+  },
+  {
+    "file": "upmxbyx95o3.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 3"
+  },
+  {
+    "file": "upmxbyx95o4.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 4"
+  },
+  {
+    "file": "upmxbyx95o5.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 5"
+  },
+  {
+    "file": "upmxbyx95o6.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 6"
+  },
+  {
+    "file": "upmxbyx95o7.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 7"
+  },
+  {
+    "file": "upmxbyx95o8.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 8"
+  },
+  {
+    "file": "upmxbyx95o9.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 9"
+  },
+  {
+    "file": "upmxbyx95o10.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 10"
+  },
+  {
+    "file": "upmxbyx95o11.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 11"
+  },
+  {
+    "file": "upmxbyx95o12.jpg",
+    "cat": "Tiệc cưới",
+    "title": "Tiệc cưới 12"
   }
 ];
