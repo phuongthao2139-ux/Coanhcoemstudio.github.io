@@ -81,7 +81,8 @@
         gallery("c",  1, 500, "Tiệc cưới",    "Tiệc cưới"),
         gallery("sk", 1, 500, "Doanh nghiệp", "Tiệc công ty"),
         gallery("le", 1, 500,  "Sự kiện",      "Sự kiện ngày lễ"),
-        gallery("sn", 1, 500,  "Sinh nhật",    "Sinh nhật")
+        gallery("sn", 1, 500,  "Sinh nhật",    "Sinh nhật"),
+        gallery("khung", 1, 500,  "Khung Frame",    "Khung ảnh")
     );
    GALLERY_PHOTOS = GALLERY_PHOTOS.concat(window.GALLERY_EXTRA || []);
     // =====================================================================
