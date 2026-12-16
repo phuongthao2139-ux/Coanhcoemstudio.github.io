@@ -25,35 +25,34 @@
         photobooth: {
             title: "PHOTOBOOTH",
             tiers: [
-                { name: "GÓI 1H", price: "2.500.000" },
-                { name: "GÓI 2H", price: "4.000.000" },
-                { name: "GÓI 3H", price: "5.000.000" },
-                { name: "GÓI FULL TIỆC", price: "6.500.000" }
+                { name: "GÓI 2 GIỜ", price: "4.000.000" },
+                { name: "GÓI 3 GIỜ", price: "5.500.000" },
+                { name: "GÓI FULL TIỆC", price: "7.000.000" }
             ],
             includes: [
                 "1 box máy chụp ( gồm máy ảnh canon siêu nét, màn hình cảm ứng , máy in dnp rx1 hs )",
-                "3 đèn chiếu sáng stdio",
+                "3 đèn chiếu sáng studio",
+                "2 nhân viên hỗ trợ chụp và điều phối khách",
+                "1 bộ phụ kiện chụp ảnh đi kèm ( gồm hashtag, bờm cài tóc, mắt kính,...)",
+                "Tặng 1 sổ scrapbook dán ảnh + bút màu ghi lời chúc",
                 "Set up miễn phí phông nền chụp ảnh đa dạng màu theo yêu cầu",
                 "Thư viện trực tuyến tải về bằng QR code , gửi toàn bộ file gốc sau tiệc",
-                "1 bộ phụ kiện chụp ảnh đi kèm ( gồm hastag, bờm cải tóc, mắt kính,...)",
-                "Tặng 1 số scrapbook dán ảnh + bút màu ghi lời chúc",
-                "2 nhân viên hỗ trợ chụp và điều phối khách",
                 "In và chụp không giới hạn trong thời gian quy định"
             ],
             note: [
-                "Giờ phát sinh 1.500.000vnđ/1h .",
+                "Giờ phát sinh 2.000.000vnđ/1h .",
                 "Miễn phí di chuyển trong bán kính 15km .",
-                "Giá chưa bao gồm thuế phí xuất hóa đơn VAT nếu khách hàng có nhu cầu"
+                "Giá chưa bao gồm thuế phí xuất hóa đơn VAT nếu khách hàng có nhu cầu xuất hóa đơn"
             ]
         },
         shoot: {
             title: "CHỤP ẢNH VÀ QUAY PHIM",
             items: [
-                { name: "CHỤP ẢNH TRUYỀN THỐNG", price: "2.500.000",
+                { name: "CHỤP ẢNH TRUYỀN THỐNG", price: "3.000.000",
                   features: ["1 máy chụp giao toàn bộ file", "Nâng tone làm mịn da", "In 100 tấm làm album"] },
-                { name: "CHỤP ẢNH PHÓNG SỰ", price: "3.500.000",
-                  features: ["1 máy chụp giao toàn bộ file", "Chụp cô dâu trang điểm, chân dung, gia đình chuẩn bị,....", "Nâng tone làm mịn da, chỉnh sửa dáng 200 tấm"] },
-                { name: "QUAY PHÓNG SỰ", price: "5.500.000",
+                { name: "CHỤP ẢNH PHÓNG SỰ", price: "4.000.000",
+                  features: ["1 máy chụp giao toàn bộ file", "Chụp cô dâu trang điểm, chân dung, gia đình chuẩn bị,...", "Nâng tone làm mịn da, chỉnh sửa dáng 200 tấm"] },
+                { name: "QUAY PHÓNG SỰ", price: "6.000.000",
                   features: ["1 máy quay phim phóng sự", "Tặng Fly cam tả cảnh", "Giao clip thành phẩm 5-10 phút"] }
             ]
         }
@@ -223,9 +222,9 @@
     // Đồng bộ các "Gói dịch vụ" trong form đặt lịch với bảng giá PRICING.photobooth (chạy 1 lần; sau đó sửa được trong #/admin/packages).
     // Muốn đồng bộ lại sau khi đổi giá trong PRICING: đổi số 1 thành 2 ở 2 chỗ "pkgSyncV".
     function syncPackages() {
-        if (db.pkgSyncV === 2) return;
-        var names = ["Gói 1H", "Gói 2H", "Gói 3H", "Gói full tiệc"];
-        var hours = [1, 2, 3, 0];
+        if (db.pkgSyncV === 3) return;
+        var names = ["Gói 2 giờ", "Gói 3 giờ", "Gói full tiệc"];
+        var hours = [2, 3, 0];
         var feats = PRICING.photobooth.includes.join("\n");
         var list = PRICING.photobooth.tiers.map(function (t, i) {
             return { name: names[i] || t.name, price: Number(String(t.price).replace(/\D/g, "")) || 0,
@@ -243,7 +242,7 @@
             return { id: i + 1, name: p.name, description: "", price: p.price, isCustomPrice: !!p.isCustomPrice, badge: p.badge,
                 durationHours: p.durationHours, sortOrder: i + 1, featured: p.featured, isActive: true, features: p.features };
         });
-        db.pkgSyncV = 2;
+        db.pkgSyncV = 3;
         save();
     }
     syncPackages();

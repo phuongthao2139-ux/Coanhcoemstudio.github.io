@@ -557,3 +557,9 @@ body.admin { background: var(--olive-50); }
     .hero-banner:has(.hero-logo) { min-height: 0; padding: 36px 0 40px; background-position: 82% 100%; }
     .hero-banner:has(.hero-logo)::before { background: rgba(18, 48, 31, .62); }
 }
+
+/* Bảng giá photobooth: 3 gói */
+.sv-tiers { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 560px) {
+    .sv-tiers { grid-template-columns: 1fr; }
+}
