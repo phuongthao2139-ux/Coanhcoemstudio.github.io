@@ -79,7 +79,7 @@
     var GALLERY_PHOTOS = [].concat(
         gallery("c",  1, 500, "Tiệc cưới",    "Tiệc cưới"),
         gallery("sk", 1, 500, "Doanh nghiệp", "Tiệc công ty"),
-        gallery("le", 1, 500,  "Sự kiện",      "Sự kiện ngày lễ"),
+        gallery("le", 1, 5,  "Sự kiện",      "Sự kiện ngày lễ"),
         gallery("sn", 1, 500,  "Sinh nhật",    "Sinh nhật"),
         gallery("khung", 1, 500,  "Khung Frame",    "Khung ảnh")
     );
@@ -394,7 +394,7 @@
     pages.home = function () {
         return siteLayout("home",
             '<section class="hero"><div class="hero-banner"><div class="container hero-grid"><div class="hero-text">' +
-            '<p class="hero-lead">LƯU GIỮ NHỮNG KHOẢNH KHẮC<br />ĐÁNG YÊU</p>' +
+            '<p class="hero-lead">LƯU GIỮ NHỮNG KHOẢNH KHẮC<br />ĐÁNG NHỚ</p>' +
             '<h1 class="hero-logo"><img src="images/coanhcoem.png" alt="Coanhcoem Studio" /></h1>' +            '<p class="hero-sub">Photobooth xinh xắn dành cho mọi sự kiện<br />Đám cưới, sinh nhật, khai trương, sự kiện doanh nghiệp...</p>' +
             '<div class="btn-row"><a class="btn btn-primary" href="#/dat-lich">Đặt lịch ngay →</a><a class="btn btn-ghost" href="#/dich-vu">Xem dịch vụ</a></div></div>' +
            '</div></div>' +
