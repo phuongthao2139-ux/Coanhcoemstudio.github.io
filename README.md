@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# MiuMiu Booth – Web tĩnh (HTML / CSS / JS)
+# Coanhcoem – Web tĩnh (HTML / CSS / JS)
 
 Không còn .NET, MVC hay SQL. Toàn bộ website là 1 trang `index.html` + `css/site.css` + `js/app.js`.
 Dữ liệu (gói giá, ảnh, yêu cầu đặt lịch) lưu trong **localStorage của trình duyệt**.
